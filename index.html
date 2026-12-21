@@ -171,11 +171,54 @@ layout: null
 <script>
   (function () {
     var slider = document.getElementById('work-slider');
+    if (!slider) return;
+    var originals = Array.prototype.slice.call(slider.children);
+    var count = originals.length;
+    if (count < 2) return;
+
+    function makeClone(card) {
+      var c = card.cloneNode(true);
+      c.setAttribute('aria-hidden', 'true');
+      c.querySelectorAll('a, button').forEach(function (el) { el.setAttribute('tabindex', '-1'); });
+      return c;
+    }
+    // One copy of the set before and after, so the strip never runs out
+    originals.forEach(function (card) { slider.appendChild(makeClone(card)); });
+    originals.slice().reverse().forEach(function (card) { slider.insertBefore(makeClone(card), slider.firstChild); });
+
+    function step() {
+      var card = slider.children[0];
+      var gap = parseFloat(getComputedStyle(slider).columnGap) || 28;
+      return card.offsetWidth + gap;
+    }
+    function setWidth() { return step() * count; }
+
+    function jump(to) {
+      slider.style.scrollBehavior = 'auto';
+      slider.style.scrollSnapType = 'none';
+      slider.scrollLeft = to;
+      slider.offsetHeight;
+      slider.style.scrollSnapType = '';
+      slider.style.scrollBehavior = '';
+    }
+
+    jump(setWidth());
+
+    var timer;
+    slider.addEventListener('scroll', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        var w = setWidth();
+        if (slider.scrollLeft < w * 0.5) jump(slider.scrollLeft + w);
+        else if (slider.scrollLeft >= w * 1.5) jump(slider.scrollLeft - w);
+      }, 120);
+    });
+
+    window.addEventListener('resize', function () { jump(setWidth()); });
+
     document.querySelectorAll('.slide-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var card = slider.querySelector('.work-card');
-        var step = card ? card.offsetWidth + 28 : 400;
-        slider.scrollBy({ left: step * Number(btn.dataset.dir), behavior: 'smooth' });
+        slider.scrollBy({ left: step() * Number(btn.dataset.dir), behavior: 'smooth' });
       });
     });
   })();
