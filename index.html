@@ -15,6 +15,8 @@ layout: null
 </head>
 <body>
 
+{% capture linkedin_icon %}<svg class="li-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="4" fill="currentColor"/><circle cx="7" cy="7.2" r="1.7" fill="#fff"/><rect x="5.5" y="10" width="3" height="8.5" fill="#fff"/><path d="M11 10h2.9v1.2c.5-.8 1.5-1.4 2.9-1.4 2.3 0 3.2 1.4 3.2 3.9v4.8h-3v-4.3c0-1.2-.4-1.9-1.4-1.9-1.1 0-1.6.8-1.6 1.9v4.3h-3z" fill="#fff"/></svg>{% endcapture %}
+
 <header class="hero">
   <nav class="nav wrap">
     <a class="brand" href="/">Lauren Kee Consulting</a>
@@ -22,6 +24,7 @@ layout: null
       <a href="#services">Services</a>
       <a href="#work">Work</a>
       <a href="#about">About</a>
+      <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" class="li-link">{{ linkedin_icon }}</a>
       <a href="#contact" class="pill pill-dark">Let's talk</a>
     </div>
   </nav>
@@ -37,9 +40,7 @@ layout: null
       </div>
     </div>
     <div class="hero-photo">
-      <!-- To add your headshot: upload it to assets/images/headshot.jpg, then replace the div below with:
-           <img src="/assets/images/headshot.jpg" alt="Lauren Kee"> -->
-      <div class="photo-placeholder">Your photo</div>
+      <img src="/assets/images/headshot.jpg" alt="Lauren Kee">
     </div>
   </div>
 </header>
@@ -48,21 +49,12 @@ layout: null
   <div class="wrap">
     <h2>Where I can help</h2>
     <p class="section-intro">Bring me in for one piece, or for the whole journey.</p>
-
-    <div class="flow">
-      {% for s in site.data.services %}
-        <span class="flow-step c-{{ s.color }}">{{ s.number }} {{ s.title }}</span>
-        {% unless forloop.last %}<span class="flow-arrow" aria-hidden="true">&rarr;</span>{% endunless %}
-      {% endfor %}
-    </div>
-
     <div class="services">
       {% for s in site.data.services %}
-      <article class="service b-{{ s.color }}">
-        <p class="service-num c-{{ s.color }}">{{ s.number }}</p>
+      <article class="service tint-{{ s.color }}">
         <h3>{{ s.title }}</h3>
         {% for q in s.quotes %}
-        <p class="quote">&ldquo;{{ q | remove: '"' }}&rdquo;</p>
+        <p class="quote">&ldquo;{{ q }}&rdquo;</p>
         {% endfor %}
         <ul>
           {% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}
@@ -73,7 +65,15 @@ layout: null
   </div>
 </section>
 
-<section id="work" class="section section-alt">
+{% assign t = site.data.testimonials[0] %}
+<section class="quote-band">
+  <figure class="wrap testimonial">
+    <blockquote>{{ t.quote }}</blockquote>
+    <figcaption>{{ t.name }}, {{ t.role }}</figcaption>
+  </figure>
+</section>
+
+<section id="work" class="section">
   <div class="wrap">
     <h2>Selected work</h2>
     <div class="work">
@@ -82,7 +82,7 @@ layout: null
         {% if w.image != "" %}
         <img class="work-img" src="{{ w.image }}" alt="">
         {% else %}
-        <div class="work-img bg-{{ w.color }}"></div>
+        <div class="work-img tint-{{ w.color }}"></div>
         {% endif %}
         <div class="work-body">
           <p class="work-org">{{ w.org }}</p>
@@ -96,25 +96,18 @@ layout: null
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">
-    <h2>Kind words</h2>
-    <div class="testimonials">
-      {% for t in site.data.testimonials %}
-      <figure class="testimonial">
-        <blockquote>{{ t.quote }}</blockquote>
-        <figcaption><strong>{{ t.name }}</strong><br>{{ t.role }}</figcaption>
-      </figure>
-      {% endfor %}
-    </div>
-  </div>
+{% assign t = site.data.testimonials[1] %}
+<section class="quote-band quote-band-alt">
+  <figure class="wrap testimonial">
+    <blockquote>{{ t.quote }}</blockquote>
+    <figcaption>{{ t.name }}, {{ t.role }}</figcaption>
+  </figure>
 </section>
 
-<section id="about" class="section section-alt">
+<section id="about" class="section">
   <div class="wrap about">
     <h2>About me</h2>
-    <p>I'm Lauren Kee, a Chicago-based project manager, researcher, and storyteller. For the past decade I've paired the rigor of strategy consulting with a deep focus on the people a project is meant to serve, at organizations including Braven, Next Street, Mercer, and The Posse Foundation.</p>
-    <p>Today I work as a fractional partner for mission-driven teams. I'm a certified PMP, Scrum Master, and Scrum Product Owner, and I bring the same warmth and adaptability to a stakeholder meeting that I bring to a stage.</p>
+    <p>With a background in strategy consulting and nonprofits, I bring the rigor and empathy to help mission-driven organizations turn complexity into clarity. I'm a human-centered, structured problem solver who unites teams around shared goals and tells stories that inspire action.</p>
   </div>
 </section>
 
@@ -122,7 +115,7 @@ layout: null
   <div class="wrap contact-inner">
     <div>
       <h2>Let's talk</h2>
-      <p class="section-intro">Tell me a little about your team and what you're working on. I'll get back to you within a few business days.</p>
+      <p class="section-intro">Tell me a little about your team and what you're working on.</p>
     </div>
     <form action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" class="form">
       <label>Name<input type="text" name="name" required></label>
@@ -137,7 +130,7 @@ layout: null
 <footer class="footer">
   <div class="wrap footer-inner">
     <span>&copy; {{ site.time | date: "%Y" }} Lauren Kee Consulting · Chicago</span>
-    <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" class="li-link">{{ linkedin_icon }}</a>
   </div>
 </footer>
 
