@@ -56,7 +56,6 @@ layout: null
         {% unless forloop.last %}<span class="service-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 12h11M12.5 7.5 17 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>{% endunless %}
         <h3>{{ s.title }}</h3>
         <p class="quote">&ldquo;{{ s.quote }}&rdquo;</p>
-        <p class="service-label">How I help</p>
         <ul>
           {% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}
         </ul>
