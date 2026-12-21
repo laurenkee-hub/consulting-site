@@ -1,0 +1,32 @@
+# Project cards near the bottom of the page.
+# image: optional path like /assets/images/apo.jpg (leave blank for a color block)
+# color: terracotta, marigold, or blue
+# link: optional URL (leave blank for no link)
+
+- title: Website and communications for a national service organization
+  org: Alpha Phi Omega
+  color: blue
+  image: ""
+  link: ""
+  summary: Listened to members through interviews and usability tests, managed the website redesign, and built a new communications strategy.
+
+- title: A small business agenda for a growing city
+  org: City of Columbus
+  color: marigold
+  image: ""
+  link: ""
+  summary: Ran focus groups, analysis, and project management for a strategy that directed $8.3M to 850 small businesses.
+
+- title: Closing the capital gap for leaders of color
+  org: New Profit
+  color: terracotta
+  image: ""
+  link: "https://issuu.com/newprofit/docs/inclusive_impact_concept_paper"
+  summary: Co-wrote research on racial funding and leadership gaps in philanthropy that informed New Profit's Inclusive Impact work.
+
+- title: A support app for people facing STI stigma
+  org: Peas, SheBuilds hackathon
+  color: blue
+  image: ""
+  link: ""
+  summary: Built two working versions of a support coach app and tested them with real users, with privacy and safety built in.

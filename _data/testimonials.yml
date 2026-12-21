@@ -1,0 +1,9 @@
+# Replace the quote text with the real testimonials.
+
+- quote: "[Testimonial from Bob London goes here.]"
+  name: Bob London
+  role: Executive Director, Alpha Phi Omega
+
+- quote: "[Testimonial from Meeri Chang goes here.]"
+  name: Meeri Chang
+  role: Product Manager, Braven

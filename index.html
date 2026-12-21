@@ -1,0 +1,145 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav wrap">
+    <a class="brand" href="/">Lauren Kee Consulting</a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="pill pill-dark">Let's talk</a>
+    </div>
+  </nav>
+
+  <div class="hero-inner wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Fractional research, project management, and storytelling</p>
+      <h1>I help mission-driven organizations turn complexity into <em>clarity.</em></h1>
+      <p class="lede">I step in wherever your team needs it most: understanding the people you serve, keeping the work moving, and telling the story so it lands.</p>
+      <div class="buttons">
+        <a href="#contact" class="pill pill-dark">Let's talk</a>
+        <a href="#work" class="pill pill-outline">See my work</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- To add your headshot: upload it to assets/images/headshot.jpg, then replace the div below with:
+           <img src="/assets/images/headshot.jpg" alt="Lauren Kee"> -->
+      <div class="photo-placeholder">Your photo</div>
+    </div>
+  </div>
+</header>
+
+<section id="services" class="section">
+  <div class="wrap">
+    <h2>Where I can help</h2>
+    <p class="section-intro">Bring me in for one piece, or for the whole journey.</p>
+
+    <div class="flow">
+      {% for s in site.data.services %}
+        <span class="flow-step c-{{ s.color }}">{{ s.number }} {{ s.title }}</span>
+        {% unless forloop.last %}<span class="flow-arrow" aria-hidden="true">&rarr;</span>{% endunless %}
+      {% endfor %}
+    </div>
+
+    <div class="services">
+      {% for s in site.data.services %}
+      <article class="service b-{{ s.color }}">
+        <p class="service-num c-{{ s.color }}">{{ s.number }}</p>
+        <h3>{{ s.title }}</h3>
+        {% for q in s.quotes %}
+        <p class="quote">&ldquo;{{ q | remove: '"' }}&rdquo;</p>
+        {% endfor %}
+        <ul>
+          {% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="work" class="section section-alt">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <div class="work">
+      {% for w in site.data.work %}
+      <article class="work-card">
+        {% if w.image != "" %}
+        <img class="work-img" src="{{ w.image }}" alt="">
+        {% else %}
+        <div class="work-img bg-{{ w.color }}"></div>
+        {% endif %}
+        <div class="work-body">
+          <p class="work-org">{{ w.org }}</p>
+          <h3>{{ w.title }}</h3>
+          <p>{{ w.summary }}</p>
+          {% if w.link != "" %}<a class="work-link" href="{{ w.link }}" target="_blank" rel="noopener">Read more &rarr;</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Kind words</h2>
+    <div class="testimonials">
+      {% for t in site.data.testimonials %}
+      <figure class="testimonial">
+        <blockquote>{{ t.quote }}</blockquote>
+        <figcaption><strong>{{ t.name }}</strong><br>{{ t.role }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section section-alt">
+  <div class="wrap about">
+    <h2>About me</h2>
+    <p>I'm Lauren Kee, a Chicago-based project manager, researcher, and storyteller. For the past decade I've paired the rigor of strategy consulting with a deep focus on the people a project is meant to serve, at organizations including Braven, Next Street, Mercer, and The Posse Foundation.</p>
+    <p>Today I work as a fractional partner for mission-driven teams. I'm a certified PMP, Scrum Master, and Scrum Product Owner, and I bring the same warmth and adaptability to a stakeholder meeting that I bring to a stage.</p>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="wrap contact-inner">
+    <div>
+      <h2>Let's talk</h2>
+      <p class="section-intro">Tell me a little about your team and what you're working on. I'll get back to you within a few business days.</p>
+    </div>
+    <form action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" class="form">
+      <label>Name<input type="text" name="name" required></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <input type="text" name="_gotcha" class="hidden-field" tabindex="-1" autocomplete="off">
+      <button type="submit" class="pill pill-dark">Send message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>&copy; {{ site.time | date: "%Y" }} Lauren Kee Consulting · Chicago</span>
+    <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+title: Lauren Kee Consulting
+description: Fractional research, project management, and storytelling for mission-driven organizations.
+url: "https://laurenkeeconsulting.com"
+linkedin: "https://www.linkedin.com/in/laurenakee"
+
+# Contact form: replace YOUR_FORM_ID with the ID from your Formspree form
+# (the part after /f/ in https://formspree.io/f/xxxxxxx)
+formspree_id: "YOUR_FORM_ID"
+
+exclude:
+  - README.md
