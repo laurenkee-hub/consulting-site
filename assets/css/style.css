@@ -150,8 +150,8 @@ h3 { font-size: 24px; margin-bottom: 14px; }
   .swoosh { height: 80px; }
   .scroll-cue { display: none; }
   .quote-band { padding: 100px 0; }
-  .contact { padding-top: 100px; }
   .section { padding: 64px 0; }
+  .contact { padding-top: 120px; }
   .services, .contact-inner { grid-template-columns: 1fr; }
   .work-card { flex-basis: 85%; }
   .slider-buttons { display: none; }
