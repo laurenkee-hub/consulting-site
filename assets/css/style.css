@@ -128,8 +128,10 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 .work-link { font-size: 17px; color: var(--amethyst); text-decoration: none; }
 
 /* About */
-.about p { max-width: 780px; }
-.about p { font-size: 22px; line-height: 1.55; margin: 0 0 18px; }
+.about { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: center; }
+.about-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 24px; }
+.about-text h2 { margin-bottom: 24px; }
+.about p { font-size: 20px; line-height: 1.6; margin: 0 0 18px; }
 
 /* How I work */
 #how { padding-top: 0; }
@@ -167,7 +169,8 @@ h3 { font-size: 24px; margin-bottom: 14px; }
   .quote-band { padding: 100px 0; }
   .section { padding: 64px 0; }
   .contact { padding-top: 120px; }
-  .services, .contact-inner, .principles { grid-template-columns: 1fr; }
+  .services, .contact-inner, .principles, .about { grid-template-columns: 1fr; }
+  .about { gap: 32px; }
   .work-card { flex-basis: 85%; }
   .slider-buttons { display: none; }
   .services { gap: 40px; row-gap: 40px; grid-template-rows: none; }
