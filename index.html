@@ -71,8 +71,8 @@ layout: null
 <section class="quote-band">
   <div class="swoosh band-in from-paper to-slate" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,62 C260,-6 560,4 840,58 C1090,106 1290,92 1440,34 L1440,160 L0,160 Z"/><path class="swoosh-fill" d="M0,112 C280,38 600,46 860,96 C1100,140 1300,124 1440,78 L1440,160 L0,160 Z"/></svg></div>
   <figure class="wrap testimonial">
-    <blockquote>{{ t.quote }}</blockquote>
-    <figcaption>{{ t.name }}, {{ t.role }}</figcaption>
+    <blockquote>&ldquo;{{ t.quote }}&rdquo;</blockquote>
+    <figcaption>{% if t.link %}<a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.name }}</a>{% else %}{{ t.name }}{% endif %}, {{ t.role }}</figcaption>
   </figure>
   <div class="swoosh band-out to-paper flip" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,62 C260,-6 560,4 840,58 C1090,106 1290,92 1440,34 L1440,160 L0,160 Z"/><path class="swoosh-fill" d="M0,112 C280,38 600,46 860,96 C1100,140 1300,124 1440,78 L1440,160 L0,160 Z"/></svg></div>
 </section>
@@ -110,8 +110,8 @@ layout: null
 <section class="quote-band quote-band-alt">
   <div class="swoosh band-in from-paper to-amethyst flip" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,62 C260,-6 560,4 840,58 C1090,106 1290,92 1440,34 L1440,160 L0,160 Z"/><path class="swoosh-fill" d="M0,112 C280,38 600,46 860,96 C1100,140 1300,124 1440,78 L1440,160 L0,160 Z"/></svg></div>
   <figure class="wrap testimonial">
-    <blockquote>{{ t.quote }}</blockquote>
-    <figcaption>{{ t.name }}, {{ t.role }}</figcaption>
+    <blockquote>&ldquo;{{ t.quote }}&rdquo;</blockquote>
+    <figcaption>{% if t.link %}<a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.name }}</a>{% else %}{{ t.name }}{% endif %}, {{ t.role }}</figcaption>
   </figure>
   <div class="swoosh band-out to-paper flip" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,62 C260,-6 560,4 840,58 C1090,106 1290,92 1440,34 L1440,160 L0,160 Z"/><path class="swoosh-fill" d="M0,112 C280,38 600,46 860,96 C1100,140 1300,124 1440,78 L1440,160 L0,160 Z"/></svg></div>
 </section>
@@ -143,7 +143,7 @@ layout: null
 
 <footer class="footer">
   <div class="wrap footer-inner">
-    <span>&copy; {{ site.time | date: "%Y" }} Lauren Kee Consulting · Chicago</span>
+    <span>&copy; {{ site.time | date: "%Y" }} Kee Consulting LLC · Chicago</span>
     <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" class="li-link">{{ linkedin_icon }}</a>
   </div>
 </footer>

@@ -1,9 +1,11 @@
-# Replace the quote text with the real testimonials.
+# Testimonials shown in the colored bands. link is optional.
 
-- quote: "[Testimonial from Bob London goes here.]"
+- quote: "Lauren is the best project manager I have ever worked with. That is no exaggeration. Her knowledge and training in customer experience is outstanding."
   name: Bob London
   role: Executive Director, Alpha Phi Omega
+  link: "https://www.linkedin.com/in/bob-london-fasae-cae-6716617/"
 
-- quote: "[Testimonial from Meeri Chang goes here.]"
+- quote: "You can throw Lauren into any problem at any level of strategic altitude, and she will deliver excellent work. She is humble, curious, and detail-oriented."
   name: Meeri Chang
   role: Product Manager, Braven
+  link: "https://www.linkedin.com/in/meerichang/"
