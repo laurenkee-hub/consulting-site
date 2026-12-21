@@ -127,8 +127,16 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 .work-link { font-size: 17px; color: var(--amethyst); text-decoration: none; }
 
 /* About */
-.about { max-width: 760px; }
+.about p { max-width: 780px; }
 .about p { font-size: 22px; line-height: 1.55; margin: 0 0 18px; }
+
+/* How I work */
+#how { padding-top: 0; }
+.principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 56px; margin-top: 36px; }
+.principle { position: relative; padding-left: 40px; }
+.principle-dot { position: absolute; left: 0; top: 6px; width: 22px; height: 22px; border-radius: 50%; }
+.principle h3 { font-size: 24px; margin-bottom: 10px; }
+.principle p { margin: 0; font-size: 18px; color: var(--ink-soft); }
 
 /* Contact */
 .contact { background: var(--mist); position: relative; padding-top: 220px; }
@@ -157,7 +165,7 @@ h3 { font-size: 24px; margin-bottom: 14px; }
   .quote-band { padding: 100px 0; }
   .section { padding: 64px 0; }
   .contact { padding-top: 120px; }
-  .services, .contact-inner { grid-template-columns: 1fr; }
+  .services, .contact-inner, .principles { grid-template-columns: 1fr; }
   .work-card { flex-basis: 85%; }
   .slider-buttons { display: none; }
   .services { gap: 40px; }

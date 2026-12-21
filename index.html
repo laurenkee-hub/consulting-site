@@ -123,6 +123,21 @@ layout: null
   </div>
 </section>
 
+<section id="how" class="section">
+  <div class="wrap">
+    <h2><span class="squiggle">How I work</span></h2>
+    <div class="principles">
+      {% for pr in site.data.principles %}
+      <article class="principle">
+        <span class="principle-dot tint-{{ pr.color }}" aria-hidden="true"></span>
+        <h3>{{ pr.title }}</h3>
+        <p>{{ pr.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="section contact">
   <div class="swoosh band-in from-paper to-mist" aria-hidden="true"><svg viewBox="0 0 1440 160" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,62 C260,-6 560,4 840,58 C1090,106 1290,92 1440,34 L1440,160 L0,160 Z"/><path class="swoosh-fill" d="M0,112 C280,38 600,46 860,96 C1100,140 1300,124 1440,78 L1440,160 L0,160 Z"/></svg></div>
   <div class="wrap contact-inner">
