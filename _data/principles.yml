@@ -1,17 +1,17 @@
-# "How I work" principles. color: mist, keylime, or amethyst
+# "What guides me" principles. icon: search, flow, checklist, or sun
 
 - title: Curiosity
-  color: mist
+  icon: search
   text: I start with humility, asking questions and learning how things really work before suggesting answers.
 
 - title: Structure
-  color: keylime
+  icon: flow
   text: I break tangled problems into clear, distinct pieces and make the decision points obvious, so everyone knows what we're solving and what comes next.
 
 - title: Ownership
-  color: amethyst
+  icon: checklist
   text: I come prepared with a clear agenda, manage up, and sweat the details, so you can focus on what you do best.
 
 - title: Warmth
-  color: mist
+  icon: sun
   text: I lead with warmth and empathy, give the work a clear throughline, and make sure no one gets left behind. Every win is shared.
