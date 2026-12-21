@@ -31,7 +31,7 @@ layout: null
 
   <div class="hero-inner wrap">
     <div class="hero-text">
-      <p class="eyebrow">Fractional research, project management, and storytelling</p>
+      <p class="eyebrow">Your fractional partner for project management, research, and storytelling</p>
       <h1>I help mission-driven organizations turn complexity into <em>clarity.</em></h1>
       <p class="lede">I step in wherever your team needs it most: understanding the people you serve, keeping the work moving, and telling the story so it lands.</p>
       <div class="buttons">
@@ -53,13 +53,13 @@ layout: null
       {% for s in site.data.services %}
       <article class="service tint-{{ s.color }}">
         <h3>{{ s.title }}</h3>
-        {% for q in s.quotes %}
-        <p class="quote">&ldquo;{{ q }}&rdquo;</p>
-        {% endfor %}
+        <p class="quote">&ldquo;{{ s.quote }}&rdquo;</p>
+        <p class="service-label">How I help</p>
         <ul>
           {% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}
         </ul>
       </article>
+      {% unless forloop.last %}<div class="service-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>{% endunless %}
       {% endfor %}
     </div>
   </div>

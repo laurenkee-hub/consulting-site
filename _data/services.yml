@@ -1,11 +1,9 @@
-# The three services, in order. Edit the text here to update the site.
+# The three services, in process order. Edit the text here to update the site.
 # color: mist, keylime, or amethyst (card background tint)
 
 - title: Understand your users and market
   color: mist
-  quotes:
-    - "We're about to build or launch something, but we're not sure it's what people actually need."
-    - "We need to understand the landscape before we commit resources."
+  quote: "We're about to launch something, but we're not sure it's what people need."
   bullets:
     - Interviews, focus groups, and usability testing
     - Landscape and market research
@@ -13,19 +11,15 @@
 
 - title: Make the work happen
   color: keylime
-  quotes:
-    - "We have more priorities than people, and important projects keep stalling."
-    - "Too many stakeholders, not enough structure. We need someone to drive it."
+  quote: "We have more priorities than people, and important projects keep stalling."
   bullets:
-    - Project and program management, Agile or waterfall
+    - Project and program management
     - Stakeholder alignment and facilitation
     - Structure, timelines, and follow-through
 
 - title: Tell your story
   color: amethyst
-  quotes:
-    - "Our work is great, but people don't get it."
-    - "We have the data and the impact. We need it to land with funders, users, or leadership."
+  quote: "Our work is great, but people don't get it."
   bullets:
     - Communications strategy and campaigns
     - Reports, decks, and web copy

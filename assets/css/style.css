@@ -62,11 +62,16 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 .tint-amethyst { background: var(--amethyst-tint); }
 
 /* Services */
-.services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.service { border-radius: 20px; padding: 32px 28px; }
-.quote { font-style: italic; color: var(--ink-soft); font-size: 17px; margin: 0 0 12px; }
-.service ul { margin: 20px 0 0; padding-left: 20px; font-size: 17px; }
-.service li { margin-bottom: 6px; }
+.services { display: grid; grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr) 44px minmax(0, 1fr); align-items: stretch; }
+.service { border-radius: 20px; padding: 32px 28px; display: flex; flex-direction: column; }
+.service h3 { font-size: 26px; margin-bottom: 18px; }
+.quote { font-style: italic; color: var(--ink); font-size: 19px; line-height: 1.45; margin: 0 0 24px; padding-bottom: 24px; border-bottom: 1px solid rgba(77, 92, 96, 0.2); }
+.service-label { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.service ul { list-style: none; margin: 0; padding: 0; font-size: 17px; }
+.service li { padding: 6px 0 6px 22px; position: relative; }
+.service li::before { content: ""; position: absolute; left: 0; top: 15px; width: 8px; height: 8px; border-radius: 50%; background: var(--slate); }
+.service-arrow { display: flex; align-items: center; justify-content: center; color: var(--slate); }
+.service-arrow svg { width: 26px; height: 26px; }
 
 /* Testimonial bands */
 .quote-band { padding: 72px 0; background: var(--slate); color: #FFF; }
@@ -112,4 +117,6 @@ h3 { font-size: 24px; margin-bottom: 14px; }
   .section { padding: 64px 0; }
   .quote-band { padding: 56px 0; }
   .services, .work, .contact-inner { grid-template-columns: 1fr; }
+  .service-arrow { padding: 10px 0; }
+  .service-arrow svg { transform: rotate(90deg); }
 }
