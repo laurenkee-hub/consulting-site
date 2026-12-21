@@ -11,7 +11,7 @@ layout: null
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=8">
+  <link rel="stylesheet" href="/assets/css/style.css?v=9">
 </head>
 <body>
 
@@ -77,13 +77,10 @@ layout: null
 
 <section id="work" class="section">
   <div class="wrap">
-    <div class="work-head">
-      <h2><span class="squiggle">Selected work</span></h2>
-      <div class="slider-buttons">
-        <button type="button" class="slide-btn" data-dir="-1" aria-label="Previous projects"><svg viewBox="0 0 24 24" style="transform: scaleX(-1)"><path d="M2 15C8 8 15 8 21 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.5 7.25L21 11 16.5 11.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <button type="button" class="slide-btn" data-dir="1" aria-label="Next projects"><svg viewBox="0 0 24 24"><path d="M2 15C8 8 15 8 21 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.5 7.25L21 11 16.5 11.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      </div>
-    </div>
+    <h2><span class="squiggle">Selected work</span></h2>
+    <div class="work-wrap">
+      <button type="button" class="slide-btn slide-prev" data-dir="-1" aria-label="Previous projects"><svg viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="slide-btn slide-next" data-dir="1" aria-label="Next projects"><svg viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <div class="work" id="work-slider">
       {% for w in site.data.work %}
       <article class="work-card">
@@ -98,6 +95,7 @@ layout: null
         </div>
       </article>
       {% endfor %}
+    </div>
     </div>
   </div>
 </section>
