@@ -80,7 +80,7 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 .hero .swoosh { bottom: -1px; }
 .band-in { top: -1px; }
 .band-out { bottom: -1px; }
-.swoosh-accent { fill: var(--keylime); }
+.swoosh-accent { display: none; }
 .band-in .swoosh-accent { fill: var(--mist); opacity: 0.8; }
 .band-out .swoosh-accent { fill: #FFFFFF; opacity: 0.18; }
 .to-mist .swoosh-accent { fill: var(--keylime); opacity: 1; }
