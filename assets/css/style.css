@@ -68,7 +68,7 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 .tint-amethyst { background: var(--amethyst-tint); }
 
 /* Services */
-.services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto auto; column-gap: 32px; row-gap: 0; }
+.services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto auto; column-gap: 56px; row-gap: 0; }
 .service { border-radius: 20px; padding: 32px 28px; position: relative; display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; align-content: start; }
 .service h3 { font-size: 26px; margin-bottom: 18px; align-self: start; }
 .quote { font-style: italic; color: var(--ink); font-size: 19px; line-height: 1.45; margin: 0 0 24px; padding-bottom: 24px; border-bottom: 1px solid rgba(77, 92, 96, 0.2); }
@@ -76,8 +76,8 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 .service ul { list-style: none; margin: 0; padding: 0; font-size: 17px; }
 .service li { padding: 6px 0 6px 22px; position: relative; }
 .service li::before { content: ""; position: absolute; left: 0; top: 15px; width: 8px; height: 8px; border-radius: 50%; background: var(--slate); }
-.service-arrow { position: absolute; top: 50%; right: -38px; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; background: #FFF; color: var(--slate); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(51, 64, 63, 0.12); z-index: 2; }
-.service-arrow svg { width: 22px; height: 22px; }
+.service-arrow { position: absolute; top: 50%; right: -55px; transform: translateY(-50%); width: 54px; height: 54px; color: #8C9A3A; display: flex; align-items: center; justify-content: center; z-index: 2; }
+.service-arrow svg { width: 54px; height: 54px; }
 
 /* Swoosh dividers */
 .swoosh { position: absolute; left: 0; width: 100%; height: 160px; line-height: 0; pointer-events: none; }
@@ -114,9 +114,9 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 /* Work */
 .work-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
 .slider-buttons { display: flex; gap: 10px; margin-bottom: 14px; }
-.slide-btn { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line); background: #FFF; color: var(--slate); display: flex; align-items: center; justify-content: center; cursor: pointer; }
-.slide-btn:hover { border-color: var(--slate); }
-.slide-btn svg { width: 22px; height: 22px; }
+.slide-btn { width: 56px; height: 48px; border: none; background: none; color: #8C9A3A; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
+.slide-btn:hover { color: var(--slate-dark); }
+.slide-btn svg { width: 52px; height: 52px; }
 .work { display: flex; gap: 28px; margin-top: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding-bottom: 8px; scrollbar-width: none; }
 .work::-webkit-scrollbar { display: none; }
 .work-card { flex: 0 0 calc((100% - 56px) / 2.6); scroll-snap-align: start; }
@@ -170,8 +170,7 @@ h3 { font-size: 24px; margin-bottom: 14px; }
   .services, .contact-inner, .principles { grid-template-columns: 1fr; }
   .work-card { flex-basis: 85%; }
   .slider-buttons { display: none; }
-  .services { gap: 40px; grid-template-rows: none; }
+  .services { gap: 40px; row-gap: 40px; grid-template-rows: none; }
   .service { display: block; }
-  .service-arrow { top: auto; right: auto; bottom: -42px; left: 50%; transform: translateX(-50%); }
-  .service-arrow svg { transform: rotate(90deg); }
+  .service-arrow { top: auto; right: auto; bottom: -47px; left: 50%; transform: translateX(-50%) rotate(90deg); }
 }

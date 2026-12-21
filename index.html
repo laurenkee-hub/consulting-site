@@ -11,7 +11,7 @@ layout: null
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=5">
+  <link rel="stylesheet" href="/assets/css/style.css?v=6">
 </head>
 <body>
 
@@ -53,7 +53,7 @@ layout: null
     <div class="services">
       {% for s in site.data.services %}
       <article class="service tint-{{ s.color }}">
-        {% unless forloop.last %}<span class="service-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 12h11M12.5 7.5 17 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>{% endunless %}
+        {% unless forloop.last %}<span class="service-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 15c5-6 12-7 19-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.2 9.2l3.8 2.8-4.3 1.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>{% endunless %}
         <h3>{{ s.title }}</h3>
         <p class="quote">&ldquo;{{ s.quote }}&rdquo;</p>
         <ul>
@@ -80,8 +80,8 @@ layout: null
     <div class="work-head">
       <h2><span class="squiggle">Selected work</span></h2>
       <div class="slider-buttons">
-        <button type="button" class="slide-btn" data-dir="-1" aria-label="Previous projects"><svg viewBox="0 0 24 24"><path d="M18 12H7M11.5 7.5 7 12l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <button type="button" class="slide-btn" data-dir="1" aria-label="Next projects"><svg viewBox="0 0 24 24"><path d="M6 12h11M12.5 7.5 17 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="slide-btn" data-dir="-1" aria-label="Previous projects"><svg viewBox="0 0 24 24" style="transform: scaleX(-1)"><path d="M2 15c5-6 12-7 19-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.2 9.2l3.8 2.8-4.3 1.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="slide-btn" data-dir="1" aria-label="Next projects"><svg viewBox="0 0 24 24"><path d="M2 15c5-6 12-7 19-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M17.2 9.2l3.8 2.8-4.3 1.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
     </div>
     <div class="work" id="work-slider">
