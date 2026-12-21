@@ -43,6 +43,8 @@ layout: null
       <img src="/assets/images/headshot.jpg" alt="Lauren Kee">
     </div>
   </div>
+  <a href="#services" class="scroll-cue" aria-label="Scroll to services"><svg viewBox="0 0 24 24"><path d="M6 9.5 12 15.5 18 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <div class="swoosh to-paper" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,84 C520,86 940,22 1440,4"/><path class="swoosh-fill" d="M0,110 L0,100 C520,102 940,38 1440,20 L1440,110 Z"/></svg></div>
 </header>
 
 <section id="services" class="section">
@@ -52,6 +54,7 @@ layout: null
     <div class="services">
       {% for s in site.data.services %}
       <article class="service tint-{{ s.color }}">
+        {% unless forloop.last %}<span class="service-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 12h11M12.5 7.5 17 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>{% endunless %}
         <h3>{{ s.title }}</h3>
         <p class="quote">&ldquo;{{ s.quote }}&rdquo;</p>
         <p class="service-label">How I help</p>
@@ -59,7 +62,6 @@ layout: null
           {% for b in s.bullets %}<li>{{ b }}</li>{% endfor %}
         </ul>
       </article>
-      {% unless forloop.last %}<div class="service-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>{% endunless %}
       {% endfor %}
     </div>
   </div>
@@ -67,10 +69,12 @@ layout: null
 
 {% assign t = site.data.testimonials[0] %}
 <section class="quote-band">
+  <div class="swoosh band-in from-paper to-slate" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,84 C520,86 940,22 1440,4"/><path class="swoosh-fill" d="M0,110 L0,100 C520,102 940,38 1440,20 L1440,110 Z"/></svg></div>
   <figure class="wrap testimonial">
     <blockquote>{{ t.quote }}</blockquote>
     <figcaption>{{ t.name }}, {{ t.role }}</figcaption>
   </figure>
+  <div class="swoosh band-out to-paper flip" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,84 C520,86 940,22 1440,4"/><path class="swoosh-fill" d="M0,110 L0,100 C520,102 940,38 1440,20 L1440,110 Z"/></svg></div>
 </section>
 
 <section id="work" class="section">
@@ -98,10 +102,12 @@ layout: null
 
 {% assign t = site.data.testimonials[1] %}
 <section class="quote-band quote-band-alt">
+  <div class="swoosh band-in from-paper to-amethyst flip" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,84 C520,86 940,22 1440,4"/><path class="swoosh-fill" d="M0,110 L0,100 C520,102 940,38 1440,20 L1440,110 Z"/></svg></div>
   <figure class="wrap testimonial">
     <blockquote>{{ t.quote }}</blockquote>
     <figcaption>{{ t.name }}, {{ t.role }}</figcaption>
   </figure>
+  <div class="swoosh band-out to-paper flip" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,84 C520,86 940,22 1440,4"/><path class="swoosh-fill" d="M0,110 L0,100 C520,102 940,38 1440,20 L1440,110 Z"/></svg></div>
 </section>
 
 <section id="about" class="section">
@@ -112,6 +118,7 @@ layout: null
 </section>
 
 <section id="contact" class="section contact">
+  <div class="swoosh band-in from-paper to-mist" aria-hidden="true"><svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path class="swoosh-accent" d="M0,84 C520,86 940,22 1440,4"/><path class="swoosh-fill" d="M0,110 L0,100 C520,102 940,38 1440,20 L1440,110 Z"/></svg></div>
   <div class="wrap contact-inner">
     <div>
       <h2>Let's talk</h2>
