@@ -151,10 +151,11 @@ layout: null
   <div class="wrap contact-inner">
     <div>
       <h2><span class="squiggle">Let's talk</span></h2>
-      <p class="section-intro">Tell me a little about your team and what you're working on.</p>
+      <p class="section-intro">I'd love to hear about your team and what you're working on.</p>
     </div>
     <form action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" class="form">
       <label>Name<input type="text" name="name" required></label>
+      <label>Organization<input type="text" name="organization"></label>
       <label>Email<input type="email" name="email" required></label>
       <label>Message<textarea name="message" rows="5" required></textarea></label>
       <input type="hidden" name="_subject" value="New inquiry from laurenkeeconsulting.com">
