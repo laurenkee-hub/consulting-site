@@ -108,6 +108,7 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 .quote-band-alt { background: var(--amethyst); }
 .testimonial { margin: 0 auto; max-width: 860px; text-align: center; }
 .testimonial blockquote { margin: 0 0 18px; font-size: clamp(24px, 3vw, 32px); line-height: 1.35; font-style: italic; }
+.quote-highlight { color: #DCE88F; font-weight: 600; }
 .testimonial figcaption { font-size: 17px; color: var(--mist); }
 .testimonial figcaption a { color: #FFF; text-underline-offset: 3px; }
 

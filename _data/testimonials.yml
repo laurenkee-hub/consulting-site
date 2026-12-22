@@ -1,11 +1,14 @@
 # Testimonials shown in the colored bands. link is optional.
+# highlight is the phrase shown in color. It must match the quote exactly.
 
 - quote: "Lauren is the best project manager I have ever worked with. That is no exaggeration. Her knowledge and training in customer experience is outstanding."
+  highlight: "best project manager"
   name: Bob London
   role: Executive Director, Alpha Phi Omega
   link: "https://www.linkedin.com/in/bob-london-fasae-cae-6716617/"
 
 - quote: "You can throw Lauren into any problem at any level of strategic altitude, and she will deliver excellent work. She is humble, curious, and detail-oriented."
+  highlight: "any problem at any level of strategic altitude"
   name: Meeri Chang
   role: Product Manager, Braven
   link: "https://www.linkedin.com/in/meerichang/"
