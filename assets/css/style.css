@@ -154,7 +154,11 @@ h3 { font-size: 24px; margin-bottom: 14px; }
 
 /* Footer */
 .footer { padding: 28px 0; font-size: 16px; color: var(--muted); }
-.footer-inner { display: flex; justify-content: space-between; align-items: center; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.footer-links { display: flex; align-items: center; gap: 20px; }
+.to-top { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: #FFF; color: var(--slate-dark); text-decoration: none; font-size: 16px; }
+.to-top:hover { border-color: var(--slate); }
+.to-top svg { width: 18px; height: 18px; }
 
 /* Mobile */
 @media (max-width: 820px) {

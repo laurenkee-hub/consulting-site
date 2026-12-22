@@ -11,13 +11,13 @@ layout: null
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css?v=9">
+  <link rel="stylesheet" href="/assets/css/style.css?v=10">
 </head>
 <body>
 
 {% capture linkedin_icon %}<svg class="li-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="4" fill="currentColor"/><circle cx="7" cy="7.2" r="1.7" fill="#fff"/><rect x="5.5" y="10" width="3" height="8.5" fill="#fff"/><path d="M11 10h2.9v1.2c.5-.8 1.5-1.4 2.9-1.4 2.3 0 3.2 1.4 3.2 3.9v4.8h-3v-4.3c0-1.2-.4-1.9-1.4-1.9-1.1 0-1.6.8-1.6 1.9v4.3h-3z" fill="#fff"/></svg>{% endcapture %}
 
-<header class="hero">
+<header class="hero" id="top">
   <nav class="nav wrap">
     <a class="brand" href="/">Lauren Kee</a>
     <div class="nav-links">
@@ -168,7 +168,10 @@ layout: null
 <footer class="footer">
   <div class="wrap footer-inner">
     <span>&copy; {{ site.time | date: "%Y" }} Kee Consulting LLC · Chicago</span>
-    <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" class="li-link">{{ linkedin_icon }}</a>
+    <div class="footer-links">
+      <a href="#top" class="to-top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14.5l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" class="li-link">{{ linkedin_icon }}</a>
+    </div>
   </div>
 </footer>
 
